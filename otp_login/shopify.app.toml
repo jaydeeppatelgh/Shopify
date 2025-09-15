@@ -1,0 +1,28 @@
+# Learn more about configuring your app at https://shopify.dev/docs/apps/tools/cli/configuration
+
+client_id = "13314398f109759a1924e3107058310f"
+name = "customer-otp-login"
+handle = "customer-otp-login"
+application_url = "https://stake-underlying-ha-reform.trycloudflare.com"
+embedded = true
+
+[build]
+automatically_update_urls_on_dev = true
+
+[webhooks]
+api_version = "2025-07"
+
+[access_scopes]
+# Learn more at https://shopify.dev/docs/apps/tools/cli/configuration#access_scopes
+scopes = "write_products,read_orders,write_orders,write_customers,read_customers,unauthenticated_write_customers,unauthenticated_read_customers"
+
+[auth]
+redirect_urls = ["https://stake-underlying-ha-reform.trycloudflare.com/auth/callback", "https://stake-underlying-ha-reform.trycloudflare.com/auth/shopify/callback", "https://stake-underlying-ha-reform.trycloudflare.com/api/auth/callback"]
+
+[app_proxy]
+subpath = "otp"
+prefix = "apps"
+url = "https://stake-underlying-ha-reform.trycloudflare.com/shopify/proxy"
+
+[pos]
+embedded = false

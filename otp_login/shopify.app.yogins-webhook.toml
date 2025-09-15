@@ -1,0 +1,35 @@
+# Learn more about configuring your app at https://shopify.dev/docs/apps/tools/cli/configuration
+
+client_id = "d2c3bfe01656f9f4249d685e003d10d2"
+application_url = "https://customers-spider-ac-tracker.trycloudflare.com"
+embedded = true
+name = "Yogin's-webhook"
+handle = "yogins-webhook"
+
+[webhooks]
+api_version = "2025-04"
+
+  [[webhooks.subscriptions]]
+  topics = [ "app/uninstalled" ]
+  uri = "/webhooks/app/uninstalled"
+
+  [[webhooks.subscriptions]]
+  uri = "/webhooks"
+  topics = [ "orders/create" ]
+
+[access_scopes]
+# Learn more at https://shopify.dev/docs/apps/tools/cli/configuration#access_scopes
+scopes = "read_orders,read_products,write_orders"
+
+[auth]
+redirect_urls = [
+  "https://customers-spider-ac-tracker.trycloudflare.com/auth/callback",
+  "https://customers-spider-ac-tracker.trycloudflare.com/auth/shopify/callback",
+  "https://customers-spider-ac-tracker.trycloudflare.com/api/auth/callback"
+]
+
+[pos]
+embedded = false
+
+[build]
+automatically_update_urls_on_dev = true

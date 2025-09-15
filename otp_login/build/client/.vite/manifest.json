@@ -1,0 +1,184 @@
+{
+  "C:/Users/lenov/Desktop/ankit/webhook-app/node_modules/@shopify/polaris/build/esm/styles.css": {
+    "file": "assets/styles-BeiPL2RV.css",
+    "src": "C:/Users/lenov/Desktop/ankit/webhook-app/node_modules/@shopify/polaris/build/esm/styles.css"
+  },
+  "_List-9KeWSRHG.js": {
+    "file": "assets/List-9KeWSRHG.js",
+    "name": "List",
+    "imports": [
+      "_index-CgAaYQMV.js",
+      "_Page-fvhFl31P.js"
+    ]
+  },
+  "_Page-fvhFl31P.js": {
+    "file": "assets/Page-fvhFl31P.js",
+    "name": "Page",
+    "imports": [
+      "_index-CgAaYQMV.js",
+      "_context--OBluJPU.js"
+    ]
+  },
+  "_components-CymVVHOw.js": {
+    "file": "assets/components-CymVVHOw.js",
+    "name": "components",
+    "imports": [
+      "_index-CgAaYQMV.js"
+    ]
+  },
+  "_context--OBluJPU.js": {
+    "file": "assets/context--OBluJPU.js",
+    "name": "context",
+    "imports": [
+      "_index-CgAaYQMV.js"
+    ]
+  },
+  "_index-Bwyeo7c4.js": {
+    "file": "assets/index-Bwyeo7c4.js",
+    "name": "index",
+    "imports": [
+      "_index-CgAaYQMV.js"
+    ]
+  },
+  "_index-CgAaYQMV.js": {
+    "file": "assets/index-CgAaYQMV.js",
+    "name": "index"
+  },
+  "_styles-CPI63Qed.js": {
+    "file": "assets/styles-CPI63Qed.js",
+    "name": "styles",
+    "imports": [
+      "_index-CgAaYQMV.js",
+      "_context--OBluJPU.js"
+    ],
+    "assets": [
+      "assets/styles-BeiPL2RV.css"
+    ]
+  },
+  "app/root.jsx?__remix-build-client-route": {
+    "file": "assets/root-eYuB_ezl.js",
+    "name": "root",
+    "src": "app/root.jsx?__remix-build-client-route",
+    "isEntry": true,
+    "imports": [
+      "_index-CgAaYQMV.js",
+      "_components-CymVVHOw.js"
+    ]
+  },
+  "app/routes/_index/route.jsx?__remix-build-client-route": {
+    "file": "assets/route-DDTwrIOq.js",
+    "name": "route",
+    "src": "app/routes/_index/route.jsx?__remix-build-client-route",
+    "isEntry": true,
+    "imports": [
+      "_index-CgAaYQMV.js",
+      "_components-CymVVHOw.js"
+    ],
+    "css": [
+      "assets/route-TqOIn4DE.css"
+    ]
+  },
+  "app/routes/app._index.jsx?__remix-build-client-route": {
+    "file": "assets/app._index-B3Gin5Pz.js",
+    "name": "app._index",
+    "src": "app/routes/app._index.jsx?__remix-build-client-route",
+    "isEntry": true,
+    "imports": [
+      "_index-CgAaYQMV.js",
+      "_index-Bwyeo7c4.js",
+      "_components-CymVVHOw.js",
+      "_Page-fvhFl31P.js",
+      "_List-9KeWSRHG.js",
+      "_context--OBluJPU.js"
+    ]
+  },
+  "app/routes/app.additional.jsx?__remix-build-client-route": {
+    "file": "assets/app.additional-BAtNM7l3.js",
+    "name": "app.additional",
+    "src": "app/routes/app.additional.jsx?__remix-build-client-route",
+    "isEntry": true,
+    "imports": [
+      "_index-CgAaYQMV.js",
+      "_index-Bwyeo7c4.js",
+      "_Page-fvhFl31P.js",
+      "_List-9KeWSRHG.js",
+      "_context--OBluJPU.js"
+    ]
+  },
+  "app/routes/app.jsx?__remix-build-client-route": {
+    "file": "assets/app-Ni1RBk2f.js",
+    "name": "app",
+    "src": "app/routes/app.jsx?__remix-build-client-route",
+    "isEntry": true,
+    "imports": [
+      "_index-CgAaYQMV.js",
+      "_components-CymVVHOw.js",
+      "_styles-CPI63Qed.js",
+      "_index-Bwyeo7c4.js",
+      "_context--OBluJPU.js"
+    ]
+  },
+  "app/routes/auth.$.jsx?__remix-build-client-route": {
+    "file": "assets/auth._-l0sNRNKZ.js",
+    "name": "auth._",
+    "src": "app/routes/auth.$.jsx?__remix-build-client-route",
+    "isEntry": true
+  },
+  "app/routes/auth.login/route.jsx?__remix-build-client-route": {
+    "file": "assets/route-BY9vC4Tb.js",
+    "name": "route",
+    "src": "app/routes/auth.login/route.jsx?__remix-build-client-route",
+    "isEntry": true,
+    "imports": [
+      "_index-CgAaYQMV.js",
+      "_styles-CPI63Qed.js",
+      "_components-CymVVHOw.js",
+      "_Page-fvhFl31P.js",
+      "_context--OBluJPU.js"
+    ]
+  },
+  "app/routes/proxy.otp-login.tsx?__remix-build-client-route": {
+    "file": "assets/proxy.otp-login-HUuT8CGf.js",
+    "name": "proxy.otp-login",
+    "src": "app/routes/proxy.otp-login.tsx?__remix-build-client-route",
+    "isEntry": true,
+    "imports": [
+      "_index-CgAaYQMV.js",
+      "_components-CymVVHOw.js"
+    ]
+  },
+  "app/routes/shopify.proxy.$slug.jsx?__remix-build-client-route": {
+    "file": "assets/shopify.proxy._slug-l0sNRNKZ.js",
+    "name": "shopify.proxy._slug",
+    "src": "app/routes/shopify.proxy.$slug.jsx?__remix-build-client-route",
+    "isEntry": true
+  },
+  "app/routes/webhooks.app.scopes_update.jsx?__remix-build-client-route": {
+    "file": "assets/webhooks.app.scopes_update-l0sNRNKZ.js",
+    "name": "webhooks.app.scopes_update",
+    "src": "app/routes/webhooks.app.scopes_update.jsx?__remix-build-client-route",
+    "isEntry": true
+  },
+  "app/routes/webhooks.app.uninstalled.jsx?__remix-build-client-route": {
+    "file": "assets/webhooks.app.uninstalled-l0sNRNKZ.js",
+    "name": "webhooks.app.uninstalled",
+    "src": "app/routes/webhooks.app.uninstalled.jsx?__remix-build-client-route",
+    "isEntry": true
+  },
+  "app/routes/webhooks.jsx?__remix-build-client-route": {
+    "file": "assets/webhooks-l0sNRNKZ.js",
+    "name": "webhooks",
+    "src": "app/routes/webhooks.jsx?__remix-build-client-route",
+    "isEntry": true
+  },
+  "node_modules/@remix-run/dev/dist/config/defaults/entry.client.tsx": {
+    "file": "assets/entry.client-CXL7Q7oE.js",
+    "name": "entry.client",
+    "src": "node_modules/@remix-run/dev/dist/config/defaults/entry.client.tsx",
+    "isEntry": true,
+    "imports": [
+      "_index-CgAaYQMV.js",
+      "_components-CymVVHOw.js"
+    ]
+  }
+}

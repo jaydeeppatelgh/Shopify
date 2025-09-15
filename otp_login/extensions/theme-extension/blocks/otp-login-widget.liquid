@@ -1,0 +1,18 @@
+<div id="otp-login-widget" class="min-h-full"></div>
+{{ 'widget.css' |  asset_url |  stylesheet_tag }}
+<script>window.currentShop = "{{shop.domain}}";</script>
+{% assign widget_config = 'otp-config-' | append: shop.domain |  append: '.js' %}
+<script src="{{ widget_config | asset_url }}" defer="defer"></script>
+<script src="{{ 'widget.js' | asset_url }}" defer="defer"></script>
+{% schema %}
+{
+  "name": "OTP Login Widget",
+  "target": "body",
+  "settings": [
+    {
+      "type": "header",
+      "content": "OTP login widget"
+    }
+  ]
+}
+{% endschema %}

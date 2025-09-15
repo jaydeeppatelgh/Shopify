@@ -1,0 +1,13 @@
+{
+  "name": "otp-widget-src",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "vite build",
+    "build-js": "vite build",
+    "build-css": "npx tailwindcss -i ./widget/styles/tailwind.css -o ../extensions/theme-extension/assets/widget.css --minify",
+    "watch-js": "vite build --watch",
+    "watch-css": "npx tailwindcss -i ./widget/styles/tailwind.css -o ../extensions/theme-extension/assets/widget.css --minify --watch",
+    "build-watch": "concurrently \"npm run watch-js\" \"npm run watch-css\""
+  }
+}
